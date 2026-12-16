@@ -12,20 +12,6 @@
   "targets": {
     "proposition": {
       "kind": "written-result",
-      "state": "preparing",
-      "target_digest": "270d2c6df1873d2879827e4c6487fac639987e2000c758da2da3e9b9c65c4b02",
-      "source": {
-        "revision": "dd1e3d50ebfb4c0197508ca2902e484995604c34",
-        "path": "README.md",
-        "sha256": "9dcedcc865e0d1c1cf3e1d267d8fce0660e793d19a2968df38fa63c898fe8ab4",
-        "authors": [
-          "Jiangdong Ai",
-          "Yongtang Shi",
-          "Raphael Yuster"
-        ],
-        "locator": "Section 4, Claim 1",
-        "prior_credit": "Ai, Shi and Yuster state the result and give its context in the cited edition."
-      },
       "reading": {
         "en": {
           "statement": "At a fixed step of the backward choice in Section 4, let $r$ be the number of arcs leaving the current vertex. Among its $42r+2$ scattered candidates, at most $42r$ fail the stated weighted neighborhood inequalities over subsets of outgoing arc and destination candidate pairs.",
@@ -37,7 +23,45 @@
           "title": "有向细分图嵌入中不合适候选点的数量上界",
           "value": "每一步都至少保留两个合适的候选点。"
         }
-      }
+      },
+      "review": {
+        "boundary_cases": "The finite indexing retains zero-size families when the source permits them. Explicit positivity and size hypotheses apply where required by the source.",
+        "correspondence": {
+          "conclusion": "At a fixed step of the backward choice in Section 4, let $r$ be the number of arcs leaving the current vertex. Among its $42r+2$ scattered candidates, at most $42r$ fail the stated weighted neighborhood inequalities over subsets of outgoing arc and destination candidate pairs.",
+          "correspondence": "The closed declaration at the cited Lean fragment binds each finite domain and then states the displayed conclusion. Finite sums give the weights of sets, and neighborhood predicates are computed from the tournament relation.",
+          "definitions": "Finite sums give the weights of sets, and neighborhood predicates are computed from the tournament relation.",
+          "hypotheses": "Vertex sets are finite, and weights and capacities are real-valued. The ordered tournament, capacity, and candidate conditions are those stated at the cited locator.",
+          "reviewer": "site-review-o8RzOfO7GU1vFpVQAFlo2IhT2-6lP9LTBHsM2XEM2h4",
+          "scope": "The fixed preprint gives the argument in Section 4, proof of Claim 1.",
+          "source_statement": "At a fixed step of the backward choice in Section 4, let $r$ be the number of arcs leaving the current vertex. Among its $42r+2$ scattered candidates, at most $42r$ fail the stated weighted neighborhood inequalities over subsets of outgoing arc and destination candidate pairs."
+        },
+        "dependencies": "Lean finite index types and the pinned Mathlib components named in the file.",
+        "domains": "Vertex sets are finite, and weights and capacities are real-valued. The ordered tournament, capacity, and candidate conditions are those stated at the cited locator.",
+        "evidence": {
+          "audit_sha256": "f7dc501b01e0dc0289df1e09b4ab8e2653619497128e16d07a888f7ecfa7a8f6",
+          "owner_pull_request": 1,
+          "proposal_sha256": "ebe48080defcafaac7b5588f04d3785bff4f58431da88417f9f9648dd5215d65"
+        },
+        "nonvacuity": "The declaration ranges over the specified finite objects and any compatible data satisfying the numerical hypotheses.",
+        "preparer": "site-publication-dd1e3d50ebfb4c0197508ca2902e484995604c34",
+        "reviewer": "site-review-o8RzOfO7GU1vFpVQAFlo2IhT2-6lP9LTBHsM2XEM2h4",
+        "source_sha256": "9dcedcc865e0d1c1cf3e1d267d8fce0660e793d19a2968df38fa63c898fe8ab4",
+        "target_digest": "270d2c6df1873d2879827e4c6487fac639987e2000c758da2da3e9b9c65c4b02"
+      },
+      "source": {
+        "authors": [
+          "Jiangdong Ai",
+          "Yongtang Shi",
+          "Raphael Yuster"
+        ],
+        "locator": "Section 4, Claim 1",
+        "path": "README.md",
+        "prior_credit": "Ai, Shi and Yuster state the result and give its context in the cited edition.",
+        "revision": "dd1e3d50ebfb4c0197508ca2902e484995604c34",
+        "sha256": "9dcedcc865e0d1c1cf3e1d267d8fce0660e793d19a2968df38fa63c898fe8ab4"
+      },
+      "state": "ready",
+      "target_digest": "270d2c6df1873d2879827e4c6487fac639987e2000c758da2da3e9b9c65c4b02"
     }
   }
 }

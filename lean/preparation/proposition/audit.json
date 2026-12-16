@@ -1,0 +1,25 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "没有出弧时仅有空子集，所有候选都合格。",
+      "clause": "full-claim",
+      "conclusion": "不满足全称不等式的候选数至多为出度的四十二倍。",
+      "definitions": "第一坐标记弧，第二坐标记终点候选。中转点由存在量词取并集。",
+      "dependencies": "本步只比较当前集合与后继集合。证明未使用后继集合相互不交，弧标签保留计数。",
+      "hypotheses": "各后继有两候选且与当前集合不交，分数有序，并有质量上限与分散性。",
+      "nonvacuity": "取一个原顶点，零弧，二十四点的均匀权重和传递序中相距至少两位的两个候选即可。",
+      "quantifiers": "固定任一步骤后对所有出弧与目标候选组成的对子集作检验。",
+      "scope_and_credit": "Ai、Shi、Yuster 第四节第一项局部计数。",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "ebe48080defcafaac7b5588f04d3785bff4f58431da88417f9f9648dd5215d65",
+  "repository": "lean4human/L4H-20261216-060503-69DC-RamseyClaimFourOne",
+  "reviewer_operation": "site-review-o8RzOfO7GU1vFpVQAFlo2IhT2-6lP9LTBHsM2XEM2h4",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "第 8 至 10 页第一项断言。每个坏点的见证集非空，半径按其大小选取，不相交球对应互不相交的见证集，得到 21 倍槽数即 42 倍出度。 质量界与分散条件还须结合选球及双重计数，不能仅由分数比较取代。",
+  "source_digest": "9dcedcc865e0d1c1cf3e1d267d8fce0660e793d19a2968df38fa63c898fe8ab4",
+  "target_id": "proposition"
+}
